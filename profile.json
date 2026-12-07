@@ -1,0 +1,144 @@
+{
+  "_note": "PUBLIC DATA ONLY. Everything in this file is served to anyone who connects. Never add phone numbers, home address, salary, ID numbers or anything you would not put on a public CV.",
+  "person": {
+    "name": "Rashidat Sikiru",
+    "goes_by": "Dammie",
+    "headline": "ML Engineer and Data Scientist building data pipelines and language technology for Nigerian and other African languages",
+    "location": "Lagos, Nigeria",
+    "summary": "ML engineer specialising in African-language AI: speech (TTS/ASR) and text data pipelines across Hausa, Yoruba, Igbo, Nigerian Pidgin and English, data-quality research, and multilingual AI safety. Came into ML from agricultural economics and data analysis, through a Data Science Nigeria bootcamp and research internship.",
+    "links": {
+      "github": "https://github.com/dammmie-beep",
+      "medium": "https://medium.com/@rasheedatsikiru",
+      "linkedin": "https://www.linkedin.com/in/rashidatsikiru/"
+      // "portfolio": "TODO: add your GitHub Pages URL when it is live"
+    }
+  },
+  "experience": [
+    {
+      "role": "ML Engineer / Data Scientist",
+      "organisation": "EqualyzAI",
+      "period": "Sept 2024 - present",
+      "highlights": [
+        "Design and maintain data processing, validation, and quality assurance pipelines for multilingual speech models (ASR and TTS) across English, Nigerian Pidgin and Hausa",
+        "Develop, train, fine-tune and evaluate machine learning and deep learning models for multilingual AI applications",
+        "Conduct model evaluation, benchmarking and error analysis to assess model performance, identify weaknesses and guide improvements",
+        "Develop automated audio quality assurance workflows using the Google Drive API, WAV metadata extraction, duration validation, ACX-standard audio quality checks, rejection logging and per-language coverage reports",
+        "Supported the collection and quality assurance of 420 hours of ASR audio and 60 hours of TTS audio in H1 2026, involving over 100 contributors",
+        "Built a Label Studio-based annotation and review pipeline for Nigerian Pidgin sentence-level data",
+        "Contribute to the development of multilingual agentic AI systems for customer engagement, particularly in multilingual and regulated-domain applications",
+        "Coordinate technical workflows and contributors to support data quality, model development and project delivery"
+      ]
+    },
+    {
+      "role": "ML Engineer & Data Scientist",
+      "organisation": "Data Science Nigeria (DSN)",
+      "period": "July 2023 - present",
+      "highlights": [
+        "Started through the DSN bootcamp and a research internship",
+        "Financial-inclusion ML work; presented AI insights to government and policy stakeholders",
+        "Facilitator at the DSN AI Bootcamp; contributes to the National AI Glossary for Hausa, Yoruba, Igbo and Pidgin",
+        "DSN Project Ownership Award (2023)"
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "organisation": "Capital Plus",
+      "period": "2019 - Dec 2022",
+      "highlights": [
+        "Quantitative analysis and forecasting on transactional data"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "naija-langid",
+      "tags": ["nlp", "language-id", "african-languages", "data-quality", "evaluation"],
+      "repo": "https://github.com/dammmie-beep/naija-langid",
+      "summary": "Language identifier for Hausa, Yoruba, Igbo, Nigerian Pidgin and English, built because popular identifiers mislabel Pidgin as English (Meta's NLLB LID does so on 60% of Pidgin news sentences).",
+      "details": [
+        "Deduplicated, leakage-free splits from MasakhaNEWS, with Unicode normalisation so tone-marked Yoruba and Igbo duplicates are caught",
+        "NaijaSenti tweets held out as an out-of-domain stress test",
+        "99.4% accuracy on news; 85% on tweets, because Igbo and Yoruba tweets usually omit diacritics. Training on accent-free copies raised tweet accuracy to 89.8%",
+        "Cut Pidgin-to-English errors from 46-60% (four existing tools) to 2.7%",
+        "Designed the data pipeline; directed an AI coding assistant for the classifier, evaluation and browser demo; tuned only on validation data"
+      ]
+    },
+    {
+      "name": "Data Quality Debugger (research)",
+      "tags": ["research", "data-quality", "explainability", "african-languages"],
+      "summary": "Explainability-based data-quality audit across 20 African languages (MasakhaPOS, MasakhaNER), run on an HPC cluster.",
+      "details": [
+        "Found annotation inconsistency, not model weakness, drove most errors in 17 of 20 languages",
+        "Built a text audit pipeline with nine quality-scoring dimensions"
+      ]
+    },
+    {
+      "name": "Polyglean and multilingual text pipeline",
+      "tags": ["data-pipeline", "text-cleaning", "african-languages"],
+      "summary": "Multi-language text cleaning pipeline for NLP and TTS datasets (written up on Medium); now being rebuilt on the FineWeb-2 / datatrove design with per-language, config-driven filtering."
+    },
+    {
+      "name": "Document RAG System",
+      "tags": ["llm", "rag", "fastapi"],
+      "repo": "https://github.com/dammmie-beep/document_rag_system",
+      "summary": "RAG service over a local corpus (sentence-transformer embeddings, ChromaDB, Groq/OpenAI) with citation-based source filtering and an abstention path for out-of-scope queries, exposed via FastAPI and CLI."
+    },
+    {
+      "name": "Banking Conversational AI Agent",
+      "tags": ["llm", "agents", "rag", "offline"],
+      "repo": "https://github.com/dammmie-beep/banking-conversational-ai-agent",
+      "summary": "Fully offline customer-service agent (Flask, llama.cpp) with FAISS-based RAG, LLM intent routing and multi-turn flows."
+    },
+    {
+      "name": "credit-risk-mlops",
+      "tags": ["mlops", "fintech"],
+      "repo": "https://github.com/dammmie-beep/credit-risk-mlops",
+      "summary": "End-to-end MLOps project for credit risk."
+    },
+    {
+      "name": "data-cleaning-agent",
+      "tags": ["agents", "data-quality"],
+      "repo": "https://github.com/dammmie-beep/data-cleaning-agent",
+      "summary": "Upload unclean structured data and get back clean data with a report."
+    },
+    {
+      "name": "data-quality-pipeline",
+      "tags": ["data-quality", "data-pipeline"],
+      "repo": "https://github.com/dammmie-beep/data-quality-pipeline",
+      "summary": "Data-quality checks for many kinds of data."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Language-Specific Gaps in AI Safety Training Datasets: A Slice-Level Audit of Hausa, Swahili, and French",
+      "role": "Co-author (Hausa)",
+      "venue": "arXiv, 2026 (BASE Fellowship)",
+      "url": "https://arxiv.org/abs/2608.13695"
+    },
+    {
+      "title": "African Voices: Nigerian-language speech dataset",
+      "role": "Contributor",
+      "venue": "OpenReview",
+      "url": "https://openreview.net/forum?id=sJJ5ajmHFx"
+    }
+
+  ],
+  "skills": {
+    "languages_and_data": ["Python", "SQL"],
+    "ml_and_nlp": ["PyTorch", "Hugging Face", "scikit-learn", "language identification", "low-resource NLP", "LLMs and RAG", "agentic systems"],
+    "speech_data": ["TTS/ASR dataset collection and QA", "ACX audio standards", "Label Studio"],
+    "mlops": ["MLflow", "Docker", "FastAPI", "GitHub Actions CI/CD"]
+  },
+  "education_and_training": [
+    "B.Agric, Agricultural Economics, Obafemi Awolowo University (2018), Second Class Upper",
+    "BASE Fellowship (AI Safety), 2026: ARENA curriculum and 8 weeks of mentored research",
+    // "WorldQuant University: Applied Data Science Lab; MSc Financial Engineering (in progress)"
+  ],
+  "community": [
+    "Program Committee, Deep Learning Indaba (2024, 2025)",
+    "Program Committee, AfricaNLP",
+    "Deep Learning Indaba Poster Prize (2024)",
+    "Mentor to student teams building AI agents; teaches agent frameworks and runs hackathons"
+  ],
+  "interests": ["multilingual AI safety", "data quality", "African-language AI", "inference engineering", "technical writing"]
+}
